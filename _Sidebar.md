@@ -1,6 +1,6 @@
 # 🏦 Demo p-banco
 
-* [🏠 Inicio (Dashboard)](/https://github.com/LuisibrosGD/historia-diaria/wiki)
+* [🏠 Inicio (Dashboard)](https://github.com/LuisibrosGD/historia-diaria/wiki)
 * [📋 Tablero de Tareas (Projects)](https://github.com/tu-usuario/tu-repo/projects)
 
 ---

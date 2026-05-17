@@ -12,7 +12,7 @@
 
 ### 📂 2. Arquitectura (DBA)
 * [🗄️ Modelo Entidad-Relación](/Diagrama-ER)
-* [📖 Diccionario de Datos SQL](/Diccionario-de-Datos)
+* [📖 Diccionario de Datos SQL](https://github.com/LuisibrosGD/historia-diaria/wiki/Diccionario%E2%80%90de%E2%80%90Datos)
 * [🔐 Variables de Entorno](/Variables-Entorno)
 
 ### 📂 3. Frontend (UI/UX)
